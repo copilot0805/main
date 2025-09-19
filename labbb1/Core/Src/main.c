@@ -101,18 +101,18 @@ int main(void)
       YELLOW,
   };
 
-  enum Color current_color = RED;
+  enum Color current_color = GREEN;
 
   while (1)
   {
-	    if(sec >= 5 && sec <= 6) {
+	    if(sec >= 3 && sec <= 4) {
 	        current_color = YELLOW;
 	    }
-	    else if(sec > 6) {
-	        current_color = GREEN;
+	    else if(sec > 4) {
+	        current_color = RED;
 	    }
 	    else {
-	        current_color = RED;
+	        current_color = GREEN;
 	    }
 
 	    switch(current_color) {
